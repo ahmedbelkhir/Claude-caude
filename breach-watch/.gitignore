@@ -1,0 +1,5 @@
+config.env
+seen.json
+seen.tmp
+breach_watch.log
+__pycache__/
